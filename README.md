@@ -2,7 +2,9 @@
 
 Um agente pessoal que roda no seu Mac, usa o **Claude Code como motor** e guarda o que aprende em **notas markdown**. Cada nota vira uma flor em volta de uma orquídea-máquina, e a cena acende quando ele lê, escreve ou responde.
 
-![Tela do Jarvis, com notas fictícias](docs/tela.jpg)
+![Print do Jarvis em uso, com notas fictícias](docs/tela.jpg)
+
+*Print da minha versão pessoal, com notas fictícias. O código deste repositório traz [outra cena](#a-cena), desenhada em SVG.*
 
 ## O que ele faz
 
@@ -24,6 +26,12 @@ app/web        app/servidor.py                                app/motor.py
 1. A página envia a mensagem ao servidor, que só atende em `localhost`.
 2. O servidor abre o Claude Code na pasta isolada `agente/`, com regras próprias, e conversa com ele em JSON, linha a linha.
 3. Cada evento (texto, nota lida, pedido de permissão) volta na hora para a tela, que anima a cena.
+
+## A cena
+
+A minha versão usa uma imagem gerada por IA a partir de uma referência visual de terceiros, por isso o arquivo não está aqui. Quem baixa o projeto recebe uma cena própria, desenhada em código por `arte/gerar_cena.py`, com o mesmo comportamento:
+
+![A cena em SVG incluída no repositório](docs/tela-svg.jpg)
 
 ## Decisões
 
@@ -76,4 +84,4 @@ O processo foi por etapas: entrevista de requisitos, protótipo visual, motor, e
 
 ## Licença
 
-[MIT](LICENSE)
+[MIT](LICENSE) para o código e a cena em SVG. A imagem de fundo que aparece no print da versão pessoal não faz parte da licença.
