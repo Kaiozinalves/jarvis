@@ -6,6 +6,12 @@ Um agente pessoal que roda no seu Mac, usa o **Claude Code como motor** e guarda
 
 *Print da minha versão pessoal, com notas fictícias. O código deste repositório traz [outra cena](#a-cena), desenhada em SVG.*
 
+## Veja funcionando
+
+![O Jarvis marca um dentista no calendário e pede permissão para criar uma pasta](docs/demo.gif)
+
+*Gravação real, com notas fictícias, acelerada em 1,4×: um pedido vira nota e compromisso, e um comando no Mac espera a permissão.*
+
 ## O que ele faz
 
 - **Conversa com memória:** guarda o que importa e resume cada conversa em uma nota.
@@ -84,4 +90,4 @@ O processo foi por etapas: entrevista de requisitos, protótipo visual, motor, e
 
 ## Licença
 
-[MIT](LICENSE) para o código e a cena em SVG. A imagem de fundo que aparece no print da versão pessoal não faz parte da licença.
+[MIT](LICENSE) para o código e a cena em SVG. A imagem de fundo que aparece no print e na gravação da versão pessoal não faz parte da licença.
