@@ -1,0 +1,13 @@
+# Dados pessoais: nunca vão para o repositório
+config.json
+agente/notas/**/*.md
+agente/estado.json
+agente/uso.json
+agente/cena.json
+agente/historico/
+agente/lixeira/
+
+.env*
+__pycache__/
+*.tmp
+.DS_Store

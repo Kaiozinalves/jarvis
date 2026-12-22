@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="864" viewBox="0 0 1536 864"><defs>
+<radialGradient id="pet" cx="50%" cy="85%" r="95%"><stop offset="0" stop-color="#e9dfe6"/><stop offset=".45" stop-color="#f7f8fa"/><stop offset="1" stop-color="#c9d3db"/></radialGradient>
+<radialGradient id="sep" cx="50%" cy="80%" r="95%"><stop offset="0" stop-color="#d8d3cf"/><stop offset="1" stop-color="#a9adb0"/></radialGradient>
+<linearGradient id="lab" x2="0" y2="1"><stop offset="0" stop-color="#ffb23e"/><stop offset=".55" stop-color="#e8502a"/><stop offset="1" stop-color="#a5121f"/></linearGradient>
+<linearGradient id="bot" x2="1" y2="1"><stop offset="0" stop-color="#d9606c"/><stop offset="1" stop-color="#6e1220"/></linearGradient>
+<linearGradient id="fol" x2="1" y2="1"><stop offset="0" stop-color="#6f8f5c"/><stop offset=".5" stop-color="#36522f"/><stop offset="1" stop-color="#1b2a1b"/></linearGradient>
+<linearGradient id="aco" x2="1"><stop offset="0" stop-color="#20262b"/><stop offset=".3" stop-color="#9aa6af"/><stop offset=".45" stop-color="#4b555d"/><stop offset="1" stop-color="#171b1f"/></linearGradient>
+<linearGradient id="acov" x2="0" y2="1"><stop offset="0" stop-color="#8d99a2"/><stop offset=".4" stop-color="#3a434a"/><stop offset="1" stop-color="#15191c"/></linearGradient>
+<linearGradient id="vid" x2="1"><stop offset="0" stop-color="#dfeaf1" stop-opacity=".34"/><stop offset=".25" stop-color="#dfeaf1" stop-opacity=".06"/><stop offset=".8" stop-color="#dfeaf1" stop-opacity=".05"/><stop offset="1" stop-color="#dfeaf1" stop-opacity=".3"/></linearGradient>
+<linearGradient id="par" x2="0" y2="1"><stop offset="0" stop-color="#3a434b"/><stop offset="1" stop-color="#20262b"/></linearGradient>
+<linearGradient id="mes" x2="0" y2="1"><stop offset="0" stop-color="#5b666f"/><stop offset=".25" stop-color="#363f46"/><stop offset="1" stop-color="#14181b"/></linearGradient>
+<filter id="b6" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="b28" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="28"/></filter>
+</defs><circle cx="768" cy="352" r="236" fill="none" stroke="#cfe8f8" stroke-width="60" opacity="0.8" filter="url(#b28)"/><circle cx="768" cy="352" r="236" fill="none" stroke="#f4fbff" stroke-width="16" opacity="1" filter="url(#b6)"/></svg>
