@@ -73,3 +73,7 @@ O processo foi por etapas: entrevista de requisitos, protótipo visual, motor, e
 - Entrevista inicial para o agente conhecer quem o usa
 - Lembretes na hora do compromisso
 - E-mail e voz
+
+## Licença
+
+[MIT](LICENSE)
